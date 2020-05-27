@@ -9,4 +9,10 @@ As I make progress on this tutorial, I am consulting the following resources:
 
 ***
 
+### Unfamiliar JavaScript Built-In Methods:
+
+#### [Array.prototype.concat() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)  
+
+
+
 [Return to Repository Index](https://github.com/RHieger/jest-tutorial-zetcode)
