@@ -7,12 +7,15 @@ This repository contains all exercises found in the Jest framework tutorial on
 
 As I make progress on this tutorial, I am consulting the following resources:
 
-### Unfamiliar JavaScript Built-In Methods:
+### JavaScript Built-In Methods on Which I Need Review:
 ***
 
 #### [Array.prototype.concat() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)  
 
 #### [Array.prototype.reduce() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)  
+
+### [Array.prototype.filter() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)  
+
 
 ***
 
