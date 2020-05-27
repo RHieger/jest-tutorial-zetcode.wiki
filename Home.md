@@ -13,6 +13,6 @@ As I make progress on this tutorial, I am consulting the following resources:
 
 #### [Array.prototype.concat() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)  
 
-
+#### [Array.prototype.reduce() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)  
 
 [Return to Repository Index](https://github.com/RHieger/jest-tutorial-zetcode)
