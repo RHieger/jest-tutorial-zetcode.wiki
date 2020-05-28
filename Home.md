@@ -14,7 +14,12 @@ As I make progress on this tutorial, I am consulting the following resources:
 
 #### [Array.prototype.reduce() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce)  
 
-### [Array.prototype.filter() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)  
+#### [Array.prototype.filter() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)  
+
+### Jest Methods and Constructs
+
+#### [Globals - Jest | test.skip](https://jestjs.io/docs/en/api#testskipname-fn)  
+
 
 
 ***
