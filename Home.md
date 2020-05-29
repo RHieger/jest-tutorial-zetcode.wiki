@@ -18,9 +18,13 @@ As I make progress on this tutorial, I am consulting the following resources:
 
 #### [String.prototype.split() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)  
 
-### JavaScript Data Types
+### JavaScript Data Types and Data Constructs
 
 #### [Grapheme Cluster - The Craft of Coding](https://craftofcoding.wordpress.com/tag/grapheme-cluster/)  
+
+#### [Palindrome - Wikipedia](https://en.wikipedia.org/wiki/Palindrome)  
+
+#### [Anagram - Wikipedia](https://en.wikipedia.org/wiki/Anagram)  
 
 ### Jest Methods and Constructs
 
