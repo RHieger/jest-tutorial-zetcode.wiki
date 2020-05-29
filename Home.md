@@ -16,11 +16,15 @@ As I make progress on this tutorial, I am consulting the following resources:
 
 #### [Array.prototype.filter() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)  
 
+#### [String.prototype.split() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)  
+
+### JavaScript Data Types
+
+#### [Grapheme Cluster - The Craft of Coding](https://craftofcoding.wordpress.com/tag/grapheme-cluster/)  
+
 ### Jest Methods and Constructs
 
 #### [Globals - Jest | test.skip](https://jestjs.io/docs/en/api#testskipname-fn)  
-
-
 
 ***
 
