@@ -7,7 +7,7 @@ This repository contains all exercises found in the Jest framework tutorial on
 
 As I make progress on this tutorial, I am consulting the following resources:
 
-### JavaScript Built-In Methods on Which I Need Review:
+### JavaScript Built-In Methods of Which I Need Review:
 ***
 
 #### [Array.prototype.concat() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)  
@@ -17,6 +17,12 @@ As I make progress on this tutorial, I am consulting the following resources:
 #### [Array.prototype.filter() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)  
 
 #### [String.prototype.split() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)  
+
+#### [Array.prototype.sort() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)  
+
+#### [Array.prototype.join() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)  
+
+#### [String.prototype.trim() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)  
 
 ### JavaScript Data Types and Data Constructs
 
