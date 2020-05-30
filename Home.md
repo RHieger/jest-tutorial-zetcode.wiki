@@ -60,5 +60,6 @@ As I make progress on this tutorial, I am consulting the following resources:
 #### [json-server - npm](https://www.npmjs.com/package/json-server)  
 
 #### [JSON Server tutorial - creating fake REST API with JSON Server | zetcode](http://zetcode.com/javascript/jsonserver/). 
+***
 
 [Return to Repository Index](https://github.com/RHieger/jest-tutorial-zetcode)
