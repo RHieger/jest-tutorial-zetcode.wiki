@@ -31,7 +31,11 @@ As I make progress on this tutorial, I am consulting the following resources:
 
 ### JavaScript Data Types and Data Constructs
 
+#### Types
+
 #### [Grapheme Cluster - The Craft of Coding](https://craftofcoding.wordpress.com/tag/grapheme-cluster/)  
+
+#### Constructs
 
 #### [Palindrome - Wikipedia](https://en.wikipedia.org/wiki/Palindrome)  
 
