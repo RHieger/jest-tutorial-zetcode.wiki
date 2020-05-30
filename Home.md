@@ -36,6 +36,7 @@ As I make progress on this tutorial, I am consulting the following resources:
 #### [Palindrome - Wikipedia](https://en.wikipedia.org/wiki/Palindrome)  
 
 #### [Anagram - Wikipedia](https://en.wikipedia.org/wiki/Anagram)  
+***
 
 ### Jest Methods and Constructs
 
