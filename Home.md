@@ -29,6 +29,13 @@ As I make progress on this tutorial, I am consulting the following resources:
 #### [String.prototype.trim() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)  
 ***
 
+#### Promises
+
+[static - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static)  
+
+[async function - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+***
+
 ### JavaScript Data Types and Data Constructs
 
 #### Types
