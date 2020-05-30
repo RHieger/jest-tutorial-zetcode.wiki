@@ -10,7 +10,7 @@ As I make progress on this tutorial, I am consulting the following resources:
 ### JavaScript Built-In Methods of Which I Need Review:
 ***
 
-### Array Methods
+#### Array Methods
 
 #### [Array.prototype.concat() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat)  
 
@@ -27,6 +27,7 @@ As I make progress on this tutorial, I am consulting the following resources:
 #### [String.prototype.split() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/split)  
 
 #### [String.prototype.trim() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)  
+***
 
 ### JavaScript Data Types and Data Constructs
 
